@@ -1,4 +1,4 @@
-📦 AI Order Entry Agent (LangChain + LangGraph)
+# 📦 AI Order Entry Agent (LangChain + LangGraph)
 
 An intelligent order processing system that reads customer emails with PDF attachments, extracts shipment details using LLMs, and automatically creates shipments using a mocked API.
 It supports tool calling, structured extraction, and human-in-the-loop follow-ups using LangGraph.
